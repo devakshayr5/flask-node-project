@@ -11,7 +11,7 @@ app.get("/", (req, res) => {
 app.post("/send", async (req, res) => {
   try {
     const response = await axios.post(
-      "http://172-31-27-165:5000/submit",
+      "http://43.205.241.95:5000/submit",
       req.body
     );
     res.json(response.data);
