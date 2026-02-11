@@ -11,7 +11,7 @@ app.get("/", (req, res) => {
 app.post("/send", async (req, res) => {
   try {
     const response = await axios.post(
-      "http://backend:5000/submit",
+      "http://172-31-27-165:5000/submit",
       req.body
     );
     res.json(response.data);
